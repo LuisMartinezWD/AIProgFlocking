@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Squared Circle Spectacle</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="noise"></div>
+  <header class="hero">
+    <p class="eyebrow">Live from the digital arena</p>
+    <h1>PRO WRESTLING<br><span>Squared Circle Spectacle</span></h1>
+    <p class="tagline">High-flying heroes. Ruthless villains. One ring. Infinite drama.</p>
+    <a class="cta" href="#card">View Tonight's Card</a>
+  </header>
+
+  <main>
+    <section class="panel marquee">
+      <div class="marquee-track">
+        <span>STEEL CAGE</span>
+        <span>NO HOLDS BARRED</span>
+        <span>LADDER WAR</span>
+        <span>MAIN EVENT</span>
+        <span>CHAMPIONSHIP GOLD</span>
+      </div>
+    </section>
+
+    <section class="panel" id="legends">
+      <h2>Legends of the Ring</h2>
+      <div class="grid">
+        <article class="card face">
+          <h3>The Titan</h3>
+          <p>A powerhouse who shakes the rafters with every slam and never backs down from a challenge.</p>
+          <span class="label">Finisher: Earthquake Drop</span>
+        </article>
+        <article class="card heel">
+          <h3>Velvet Viper</h3>
+          <p>Calculated, quick, and dangerously charismatic. Wins matches with mind games and precision strikes.</p>
+          <span class="label">Finisher: Serpent Lock</span>
+        </article>
+        <article class="card wildcard">
+          <h3>Neon Nova</h3>
+          <p>An aerial artist with electric style, flipping through the air like gravity is just a suggestion.</p>
+          <span class="label">Finisher: Starfall Spiral</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="panel timeline">
+      <h2>Road to Glory</h2>
+      <ol>
+        <li><strong>Qualifier Clash:</strong> Underdogs battle veterans for a title shot.</li>
+        <li><strong>Faction Feud:</strong> Rival stables collide in a six-person chaos match.</li>
+        <li><strong>Contract Signing:</strong> Verbal jabs become a ringside brawl.</li>
+        <li><strong>Championship Night:</strong> Gold is on the line under blinding lights.</li>
+      </ol>
+    </section>
+
+    <section class="panel" id="card">
+      <h2>Dynamic Match Generator</h2>
+      <p>Tap the button to book a random dream match.</p>
+      <button id="bookBtn">Book the Main Event</button>
+      <div id="matchResult" aria-live="polite">Tonight's main event will appear here...</div>
+    </section>
+  </main>
+
+  <footer>
+    <p>"In this ring, stories are told in suplexes and spotlight."</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
